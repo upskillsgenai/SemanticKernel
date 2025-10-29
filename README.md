@@ -1,6 +1,6 @@
 ## 💻 Set Up the Development Environment
 
-1. Open **VS Code**.  
+1. Launch Create a generative AI chat app LAB and Open **VS Code**.  
 2. Create a folder named `Day-3`.  
 3. Open **Terminal** (`View -> Terminal`) and create a virtual environment using the steps below.
 
